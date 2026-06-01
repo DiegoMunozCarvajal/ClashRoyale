@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "Diego", email = "diego.munozc@udea.edu.co" }
 ]
-requires-python = ">=3.14"
+requires-python = ">=3.12"
 dependencies = [
     "aiosqlite>=0.22.1",
     "httpx>=0.28.1",
