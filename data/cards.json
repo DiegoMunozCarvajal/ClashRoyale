@@ -1,0 +1,3066 @@
+[
+  {
+    "id": "knight",
+    "name": "Knight",
+    "elixir": 3,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "tank",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 1,
+    "synergies": [
+      "goblin_barrel",
+      "graveyard",
+      "x_bow"
+    ]
+  },
+  {
+    "id": "archers",
+    "name": "Archers",
+    "elixir": 3,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 1,
+    "synergies": [
+      "x_bow",
+      "mortar",
+      "hog_rider"
+    ]
+  },
+  {
+    "id": "goblins",
+    "name": "Goblins",
+    "elixir": 2,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "cycle",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 1,
+    "synergies": [
+      "goblin_barrel",
+      "hog_rider"
+    ]
+  },
+  {
+    "id": "goblin_cage",
+    "name": "Goblin Cage",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "building",
+    "roles": [
+      "building",
+      "tank_killer"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 5,
+    "synergies": [
+      "hog_rider",
+      "royal_giant",
+      "golem"
+    ]
+  },
+  {
+    "id": "bomber",
+    "name": "Bomber",
+    "elixir": 2,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": false,
+    "arena": 2,
+    "synergies": [
+      "golem",
+      "giant",
+      "royal_giant"
+    ]
+  },
+  {
+    "id": "skeletons",
+    "name": "Skeletons",
+    "elixir": 1,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "cycle"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 1,
+    "synergies": [
+      "hog_rider",
+      "x_bow",
+      "mortar",
+      "miner"
+    ]
+  },
+  {
+    "id": "barbarians",
+    "name": "Barbarians",
+    "elixir": 5,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "tank_killer",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 3,
+    "synergies": [
+      "golem",
+      "giant",
+      "royal_giant"
+    ]
+  },
+  {
+    "id": "bats",
+    "name": "Bats",
+    "elixir": 2,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "cycle",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 5,
+    "synergies": [
+      "miner",
+      "golem",
+      "lava_hound"
+    ]
+  },
+  {
+    "id": "royal_recruits",
+    "name": "Royal Recruits",
+    "elixir": 7,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "tank",
+      "splash"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 7,
+    "synergies": [
+      "flying_machine",
+      "royal_hogs",
+      "three_musketeers"
+    ]
+  },
+  {
+    "id": "royal_giant",
+    "name": "Royal Giant",
+    "elixir": 6,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "win_condition",
+      "tank"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "evolution": true,
+    "arena": 7,
+    "synergies": [
+      "fisherman",
+      "fireball",
+      "lightning",
+      "zap"
+    ]
+  },
+  {
+    "id": "ice_spirit",
+    "name": "Ice Spirit",
+    "elixir": 1,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "cycle",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 8,
+    "synergies": [
+      "hog_rider",
+      "x_bow",
+      "royal_giant"
+    ]
+  },
+  {
+    "id": "skeleton_barrel",
+    "name": "Skeleton Barrel",
+    "elixir": 3,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "win_condition",
+      "cycle"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "arena": 10,
+    "synergies": [
+      "miner",
+      "goblin_barrel",
+      "dart_goblin"
+    ]
+  },
+  {
+    "id": "firecracker",
+    "name": "Firecracker",
+    "elixir": 3,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 10,
+    "synergies": [
+      "hog_rider",
+      "royal_giant",
+      "goblin_giant"
+    ]
+  },
+  {
+    "id": "minions",
+    "name": "Minions",
+    "elixir": 3,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 1,
+    "synergies": [
+      "lava_hound",
+      "golem",
+      "giant"
+    ]
+  },
+  {
+    "id": "spear_goblins",
+    "name": "Spear Goblins",
+    "elixir": 2,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "cycle",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 1,
+    "synergies": [
+      "goblin_barrel",
+      "goblin_giant",
+      "miner"
+    ]
+  },
+  {
+    "id": "gang",
+    "name": "Goblin Gang",
+    "elixir": 3,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "swarm",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 1,
+    "synergies": [
+      "goblin_barrel",
+      "miner",
+      "hog_rider"
+    ]
+  },
+  {
+    "id": "tombstone",
+    "name": "Tombstone",
+    "elixir": 3,
+    "rarity": "rare",
+    "type": "building",
+    "roles": [
+      "building",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 1,
+    "synergies": [
+      "lava_hound",
+      "golem",
+      "giant"
+    ]
+  },
+  {
+    "id": "giant",
+    "name": "Giant",
+    "elixir": 5,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "win_condition",
+      "tank"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "arena": 1,
+    "synergies": [
+      "graveyard",
+      "balloon",
+      "witch",
+      "musketeer",
+      "prince"
+    ]
+  },
+  {
+    "id": "musketeer",
+    "name": "Musketeer",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 1,
+    "synergies": [
+      "giant",
+      "golem",
+      "hog_rider"
+    ]
+  },
+  {
+    "id": "mini_pekka",
+    "name": "Mini P.E.K.K.A.",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "tank_killer"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 1,
+    "synergies": [
+      "giant",
+      "hog_rider",
+      "miner"
+    ]
+  },
+  {
+    "id": "valkyrie",
+    "name": "Valkyrie",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "tank"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 2,
+    "synergies": [
+      "giant",
+      "golem",
+      "hog_rider",
+      "goblin_barrel"
+    ]
+  },
+  {
+    "id": "wizard",
+    "name": "Wizard",
+    "elixir": 5,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 5,
+    "synergies": [
+      "giant",
+      "golem",
+      "pekka"
+    ]
+  },
+  {
+    "id": "hog_rider",
+    "name": "Hog Rider",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "win_condition"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "evolution": true,
+    "arena": 4,
+    "synergies": [
+      "earthquake",
+      "fireball",
+      "ice_spirit",
+      "skeletons",
+      "cannon",
+      "musketeer"
+    ]
+  },
+  {
+    "id": "battle_ram",
+    "name": "Battle Ram",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "win_condition"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "evolution": true,
+    "arena": 3,
+    "synergies": [
+      "pekka",
+      "bandit",
+      "royal_ghost",
+      "zap"
+    ]
+  },
+  {
+    "id": "three_musketeers",
+    "name": "Three Musketeers",
+    "elixir": 9,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 7,
+    "synergies": [
+      "battle_ram",
+      "royal_hogs",
+      "pump",
+      "giant"
+    ]
+  },
+  {
+    "id": "flying_machine",
+    "name": "Flying Machine",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 9,
+    "synergies": [
+      "royal_recruits",
+      "lava_hound",
+      "golem"
+    ]
+  },
+  {
+    "id": "zappies",
+    "name": "Zappies",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 11,
+    "synergies": [
+      "golem",
+      "giant",
+      "pekka"
+    ]
+  },
+  {
+    "id": "elixir_golem",
+    "name": "Elixir Golem",
+    "elixir": 3,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "win_condition",
+      "tank"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "arena": 11,
+    "synergies": [
+      "battle_healer",
+      "electro_dragon",
+      "night_witch"
+    ]
+  },
+  {
+    "id": "dart_goblin",
+    "name": "Dart Goblin",
+    "elixir": 3,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support",
+      "cycle"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "evolution": false,
+    "arena": 9,
+    "synergies": [
+      "goblin_barrel",
+      "miner",
+      "princess",
+      "hog_rider"
+    ]
+  },
+  {
+    "id": "earthquake",
+    "name": "Earthquake",
+    "elixir": 3,
+    "rarity": "rare",
+    "type": "spell",
+    "roles": [
+      "spell_small"
+    ],
+    "targets": [
+      "ground",
+      "buildings"
+    ],
+    "arena": 8,
+    "synergies": [
+      "hog_rider",
+      "royal_hogs",
+      "battle_ram"
+    ]
+  },
+  {
+    "id": "heal_spirit",
+    "name": "Heal Spirit",
+    "elixir": 1,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "cycle",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 10,
+    "synergies": [
+      "hog_rider",
+      "royal_hogs",
+      "pekka"
+    ]
+  },
+  {
+    "id": "pump",
+    "name": "Elixir Collector",
+    "elixir": 6,
+    "rarity": "rare",
+    "type": "building",
+    "roles": [
+      "building"
+    ],
+    "targets": [],
+    "arena": 6,
+    "synergies": [
+      "three_musketeers",
+      "golem",
+      "pekka"
+    ]
+  },
+  {
+    "id": "baby_dragon",
+    "name": "Baby Dragon",
+    "elixir": 4,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "anti_air",
+      "tank"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 1,
+    "synergies": [
+      "golem",
+      "lava_hound",
+      "giant",
+      "graveyard"
+    ]
+  },
+  {
+    "id": "witch",
+    "name": "Witch",
+    "elixir": 5,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 1,
+    "synergies": [
+      "giant",
+      "golem",
+      "pekka"
+    ]
+  },
+  {
+    "id": "skeleton_army",
+    "name": "Skeleton Army",
+    "elixir": 3,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "swarm",
+      "tank_killer"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": false,
+    "arena": 1,
+    "synergies": [
+      "goblin_barrel",
+      "miner",
+      "graveyard"
+    ]
+  },
+  {
+    "id": "prince",
+    "name": "Prince",
+    "elixir": 5,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "win_condition",
+      "tank_killer"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 1,
+    "synergies": [
+      "giant",
+      "pekka",
+      "dark_prince"
+    ]
+  },
+  {
+    "id": "balloon",
+    "name": "Balloon",
+    "elixir": 5,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "win_condition"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "arena": 2,
+    "synergies": [
+      "lava_hound",
+      "freeze",
+      "rage",
+      "miner",
+      "lumberjack"
+    ]
+  },
+  {
+    "id": "giant_skeleton",
+    "name": "Giant Skeleton",
+    "elixir": 6,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "tank",
+      "splash"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 2,
+    "synergies": [
+      "clone",
+      "tornado",
+      "graveyard"
+    ]
+  },
+  {
+    "id": "pekka",
+    "name": "P.E.K.K.A.",
+    "elixir": 7,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "tank_killer",
+      "tank"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 4,
+    "synergies": [
+      "battle_ram",
+      "bandit",
+      "royal_ghost",
+      "electro_wizard",
+      "poison"
+    ]
+  },
+  {
+    "id": "golem",
+    "name": "Golem",
+    "elixir": 8,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "win_condition",
+      "tank"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "arena": 3,
+    "synergies": [
+      "night_witch",
+      "baby_dragon",
+      "lumberjack",
+      "lightning",
+      "tornado"
+    ]
+  },
+  {
+    "id": "poison",
+    "name": "Poison",
+    "elixir": 4,
+    "rarity": "epic",
+    "type": "spell",
+    "roles": [
+      "spell_medium"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 5,
+    "synergies": [
+      "miner",
+      "graveyard",
+      "pekka",
+      "golem"
+    ]
+  },
+  {
+    "id": "dark_prince",
+    "name": "Dark Prince",
+    "elixir": 4,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 7,
+    "synergies": [
+      "prince",
+      "pekka",
+      "giant"
+    ]
+  },
+  {
+    "id": "freeze",
+    "name": "Freeze",
+    "elixir": 4,
+    "rarity": "epic",
+    "type": "spell",
+    "roles": [
+      "spell_medium"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 8,
+    "synergies": [
+      "balloon",
+      "graveyard",
+      "hog_rider"
+    ]
+  },
+  {
+    "id": "clone",
+    "name": "Clone",
+    "elixir": 3,
+    "rarity": "epic",
+    "type": "spell",
+    "roles": [
+      "spell_small"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 8,
+    "synergies": [
+      "giant_skeleton",
+      "golem",
+      "lava_hound",
+      "skeleton_barrel"
+    ]
+  },
+  {
+    "id": "rage",
+    "name": "Rage",
+    "elixir": 2,
+    "rarity": "epic",
+    "type": "spell",
+    "roles": [
+      "spell_small"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 3,
+    "synergies": [
+      "balloon",
+      "lumberjack",
+      "hog_rider",
+      "golem"
+    ]
+  },
+  {
+    "id": "mirror",
+    "name": "Mirror",
+    "elixir": 0,
+    "rarity": "epic",
+    "type": "spell",
+    "roles": [],
+    "targets": [],
+    "arena": 5,
+    "synergies": [
+      "goblin_barrel",
+      "hog_rider",
+      "rocket"
+    ]
+  },
+  {
+    "id": "goblin_barrel",
+    "name": "Goblin Barrel",
+    "elixir": 3,
+    "rarity": "epic",
+    "type": "spell",
+    "roles": [
+      "win_condition"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": false,
+    "arena": 6,
+    "synergies": [
+      "princess",
+      "log",
+      "rocket",
+      "gang",
+      "dart_goblin"
+    ]
+  },
+  {
+    "id": "lightning",
+    "name": "Lightning",
+    "elixir": 6,
+    "rarity": "epic",
+    "type": "spell",
+    "roles": [
+      "spell_heavy"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 4,
+    "synergies": [
+      "golem",
+      "lava_hound",
+      "royal_giant",
+      "pekka"
+    ]
+  },
+  {
+    "id": "tornado",
+    "name": "Tornado",
+    "elixir": 3,
+    "rarity": "epic",
+    "type": "spell",
+    "roles": [
+      "spell_small"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 6,
+    "synergies": [
+      "ice_wizard",
+      "executioner",
+      "baby_dragon",
+      "rocket"
+    ]
+  },
+  {
+    "id": "x_bow",
+    "name": "X-Bow",
+    "elixir": 6,
+    "rarity": "epic",
+    "type": "building",
+    "roles": [
+      "win_condition",
+      "siege",
+      "building"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 3,
+    "synergies": [
+      "tesla",
+      "knight",
+      "archers",
+      "skeletons",
+      "ice_spirit",
+      "log",
+      "fireball"
+    ]
+  },
+  {
+    "id": "executioner",
+    "name": "Executioner",
+    "elixir": 5,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "anti_air"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 9,
+    "synergies": [
+      "tornado",
+      "golem",
+      "giant",
+      "hog_rider"
+    ]
+  },
+  {
+    "id": "cannon_cart",
+    "name": "Cannon Cart",
+    "elixir": 5,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 10,
+    "synergies": [
+      "golem",
+      "giant",
+      "graveyard"
+    ]
+  },
+  {
+    "id": "goblin_giant",
+    "name": "Goblin Giant",
+    "elixir": 6,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "win_condition",
+      "tank"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "arena": 9,
+    "synergies": [
+      "sparky",
+      "dark_prince",
+      "firecracker",
+      "rage"
+    ]
+  },
+  {
+    "id": "electro_giant",
+    "name": "Electro Giant",
+    "elixir": 7,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "win_condition",
+      "tank"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "arena": 11,
+    "synergies": [
+      "tornado",
+      "lightning",
+      "bomber"
+    ]
+  },
+  {
+    "id": "bowler",
+    "name": "Bowler",
+    "elixir": 5,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "tank"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 8,
+    "synergies": [
+      "graveyard",
+      "giant",
+      "golem"
+    ]
+  },
+  {
+    "id": "hunter",
+    "name": "Hunter",
+    "elixir": 4,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "tank_killer",
+      "anti_air"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 9,
+    "synergies": [
+      "golem",
+      "giant",
+      "royal_giant"
+    ]
+  },
+  {
+    "id": "guards",
+    "name": "Guards",
+    "elixir": 3,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "support",
+      "tank_killer"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 7,
+    "synergies": [
+      "golem",
+      "giant",
+      "hog_rider"
+    ]
+  },
+  {
+    "id": "electro_dragon",
+    "name": "Electro Dragon",
+    "elixir": 5,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 11,
+    "synergies": [
+      "golem",
+      "elixir_golem",
+      "giant"
+    ]
+  },
+  {
+    "id": "wall_breakers",
+    "name": "Wall Breakers",
+    "elixir": 2,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "win_condition",
+      "cycle"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "evolution": true,
+    "arena": 5,
+    "synergies": [
+      "miner",
+      "magic_archer",
+      "battle_ram"
+    ]
+  },
+  {
+    "id": "royal_hogs",
+    "name": "Royal Hogs",
+    "elixir": 5,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "win_condition"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "arena": 7,
+    "synergies": [
+      "earthquake",
+      "fireball",
+      "zappies",
+      "royal_recruits"
+    ]
+  },
+  {
+    "id": "log",
+    "name": "The Log",
+    "elixir": 2,
+    "rarity": "legendary",
+    "type": "spell",
+    "roles": [
+      "spell_small",
+      "splash"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 6,
+    "synergies": [
+      "hog_rider",
+      "goblin_barrel",
+      "x_bow",
+      "mortar",
+      "miner"
+    ]
+  },
+  {
+    "id": "princess",
+    "name": "Princess",
+    "elixir": 3,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 7,
+    "synergies": [
+      "goblin_barrel",
+      "miner",
+      "log",
+      "rocket"
+    ]
+  },
+  {
+    "id": "ice_wizard",
+    "name": "Ice Wizard",
+    "elixir": 3,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "evolution": false,
+    "arena": 8,
+    "synergies": [
+      "tornado",
+      "graveyard",
+      "x_bow",
+      "hog_rider"
+    ]
+  },
+  {
+    "id": "miner",
+    "name": "Miner",
+    "elixir": 3,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "win_condition",
+      "tank"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 4,
+    "synergies": [
+      "poison",
+      "wall_breakers",
+      "bats",
+      "magic_archer",
+      "mortar"
+    ]
+  },
+  {
+    "id": "sparky",
+    "name": "Sparky",
+    "elixir": 6,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "tank_killer"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 6,
+    "synergies": [
+      "goblin_giant",
+      "giant",
+      "tornado",
+      "rage"
+    ]
+  },
+  {
+    "id": "lava_hound",
+    "name": "Lava Hound",
+    "elixir": 7,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "win_condition",
+      "tank"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "arena": 4,
+    "synergies": [
+      "balloon",
+      "minions",
+      "arrows",
+      "tombstone",
+      "flying_machine"
+    ]
+  },
+  {
+    "id": "lumberjack",
+    "name": "Lumberjack",
+    "elixir": 4,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "tank_killer",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 8,
+    "synergies": [
+      "balloon",
+      "golem",
+      "giant",
+      "hog_rider"
+    ]
+  },
+  {
+    "id": "inferno_dragon",
+    "name": "Inferno Dragon",
+    "elixir": 4,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "tank_killer",
+      "anti_air"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 6,
+    "synergies": [
+      "golem",
+      "lava_hound",
+      "giant"
+    ]
+  },
+  {
+    "id": "night_witch",
+    "name": "Night Witch",
+    "elixir": 4,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "support",
+      "anti_air"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 6,
+    "synergies": [
+      "golem",
+      "giant",
+      "elixir_golem"
+    ]
+  },
+  {
+    "id": "electro_wizard",
+    "name": "Electro Wizard",
+    "elixir": 4,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 7,
+    "synergies": [
+      "pekka",
+      "giant",
+      "hog_rider",
+      "royal_giant"
+    ]
+  },
+  {
+    "id": "magic_archer",
+    "name": "Magic Archer",
+    "elixir": 4,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "splash",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 5,
+    "synergies": [
+      "pekka",
+      "miner",
+      "tornado",
+      "wall_breakers"
+    ]
+  },
+  {
+    "id": "ram_rider",
+    "name": "Ram Rider",
+    "elixir": 5,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "win_condition"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "arena": 11,
+    "synergies": [
+      "pekka",
+      "poison",
+      "bandit"
+    ]
+  },
+  {
+    "id": "royal_ghost",
+    "name": "Royal Ghost",
+    "elixir": 3,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 7,
+    "synergies": [
+      "pekka",
+      "battle_ram",
+      "bandit",
+      "miner"
+    ]
+  },
+  {
+    "id": "bandit",
+    "name": "Bandit",
+    "elixir": 3,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 9,
+    "synergies": [
+      "pekka",
+      "battle_ram",
+      "royal_ghost",
+      "magic_archer"
+    ]
+  },
+  {
+    "id": "fisherman",
+    "name": "Fisherman",
+    "elixir": 3,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "support",
+      "tank_killer"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 10,
+    "synergies": [
+      "royal_giant",
+      "golem",
+      "pekka",
+      "hunter"
+    ]
+  },
+  {
+    "id": "mother_witch",
+    "name": "Mother Witch",
+    "elixir": 4,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 10,
+    "synergies": [
+      "giant",
+      "golem",
+      "royal_hogs"
+    ]
+  },
+  {
+    "id": "phoenix",
+    "name": "Phoenix",
+    "elixir": 4,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "tank_killer",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 11,
+    "synergies": [
+      "golem",
+      "lava_hound",
+      "giant"
+    ]
+  },
+  {
+    "id": "monk",
+    "name": "Monk",
+    "elixir": 5,
+    "rarity": "champion",
+    "type": "troop",
+    "roles": [
+      "tank",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 12,
+    "synergies": [
+      "goblin_barrel",
+      "hog_rider",
+      "wall_breakers"
+    ]
+  },
+  {
+    "id": "golden_knight",
+    "name": "Golden Knight",
+    "elixir": 4,
+    "rarity": "champion",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 12,
+    "synergies": [
+      "pekka",
+      "battle_ram",
+      "ram_rider"
+    ]
+  },
+  {
+    "id": "archer_queen",
+    "name": "Archer Queen",
+    "elixir": 5,
+    "rarity": "champion",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 12,
+    "synergies": [
+      "hog_rider",
+      "royal_giant",
+      "pekka"
+    ]
+  },
+  {
+    "id": "skeleton_king",
+    "name": "Skeleton King",
+    "elixir": 4,
+    "rarity": "champion",
+    "type": "troop",
+    "roles": [
+      "tank",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 12,
+    "synergies": [
+      "graveyard",
+      "goblin_barrel",
+      "miner"
+    ]
+  },
+  {
+    "id": "mighty_miner",
+    "name": "Mighty Miner",
+    "elixir": 4,
+    "rarity": "champion",
+    "type": "troop",
+    "roles": [
+      "tank_killer",
+      "tank"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 12,
+    "synergies": [
+      "miner",
+      "wall_breakers",
+      "golem"
+    ]
+  },
+  {
+    "id": "little_prince",
+    "name": "Little Prince",
+    "elixir": 3,
+    "rarity": "champion",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 12,
+    "synergies": [
+      "giant",
+      "golem",
+      "royal_giant"
+    ]
+  },
+  {
+    "id": "goblin_stein",
+    "name": "Goblinstein",
+    "elixir": 5,
+    "rarity": "champion",
+    "type": "troop",
+    "roles": [
+      "tank",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 12,
+    "synergies": [
+      "hog_rider",
+      "royal_giant",
+      "golem"
+    ]
+  },
+  {
+    "id": "battle_healer",
+    "name": "Battle Healer",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "support",
+      "tank"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 11,
+    "synergies": [
+      "elixir_golem",
+      "golem",
+      "pekka"
+    ]
+  },
+  {
+    "id": "fire_spirit",
+    "name": "Fire Spirit",
+    "elixir": 1,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "cycle"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 5,
+    "synergies": [
+      "hog_rider",
+      "royal_hogs",
+      "x_bow"
+    ]
+  },
+  {
+    "id": "tesla",
+    "name": "Tesla",
+    "elixir": 4,
+    "rarity": "common",
+    "type": "building",
+    "roles": [
+      "building",
+      "anti_air",
+      "tank_killer"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 4,
+    "synergies": [
+      "x_bow",
+      "hog_rider",
+      "mortar"
+    ]
+  },
+  {
+    "id": "mortar",
+    "name": "Mortar",
+    "elixir": 4,
+    "rarity": "common",
+    "type": "building",
+    "roles": [
+      "win_condition",
+      "siege",
+      "building",
+      "splash"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 6,
+    "synergies": [
+      "miner",
+      "knight",
+      "archers",
+      "skeletons",
+      "log",
+      "rocket"
+    ]
+  },
+  {
+    "id": "bomb_tower",
+    "name": "Bomb Tower",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "building",
+    "roles": [
+      "building",
+      "splash"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 6,
+    "synergies": [
+      "miner",
+      "hog_rider",
+      "golem"
+    ]
+  },
+  {
+    "id": "inferno_tower",
+    "name": "Inferno Tower",
+    "elixir": 5,
+    "rarity": "rare",
+    "type": "building",
+    "roles": [
+      "building",
+      "tank_killer"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 4,
+    "synergies": [
+      "hog_rider",
+      "giant",
+      "golem"
+    ]
+  },
+  {
+    "id": "goblin_hut",
+    "name": "Goblin Hut",
+    "elixir": 5,
+    "rarity": "rare",
+    "type": "building",
+    "roles": [
+      "building",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 1,
+    "synergies": [
+      "golem",
+      "giant",
+      "lava_hound"
+    ]
+  },
+  {
+    "id": "barbarian_hut",
+    "name": "Barbarian Hut",
+    "elixir": 6,
+    "rarity": "rare",
+    "type": "building",
+    "roles": [
+      "building",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 3,
+    "synergies": [
+      "golem",
+      "giant",
+      "three_musketeers"
+    ]
+  },
+  {
+    "id": "furnace",
+    "name": "Furnace",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "building",
+    "roles": [
+      "building",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 5,
+    "synergies": [
+      "hog_rider",
+      "miner",
+      "golem"
+    ]
+  },
+  {
+    "id": "rocket",
+    "name": "Rocket",
+    "elixir": 6,
+    "rarity": "rare",
+    "type": "spell",
+    "roles": [
+      "spell_heavy"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 6,
+    "synergies": [
+      "goblin_barrel",
+      "x_bow",
+      "mortar",
+      "tornado"
+    ]
+  },
+  {
+    "id": "arrows",
+    "name": "Arrows",
+    "elixir": 3,
+    "rarity": "common",
+    "type": "spell",
+    "roles": [
+      "spell_small",
+      "splash"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 1,
+    "synergies": [
+      "lava_hound",
+      "balloon",
+      "goblin_barrel"
+    ]
+  },
+  {
+    "id": "zap",
+    "name": "Zap",
+    "elixir": 2,
+    "rarity": "common",
+    "type": "spell",
+    "roles": [
+      "spell_small"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 4,
+    "synergies": [
+      "hog_rider",
+      "pekka",
+      "golem",
+      "giant",
+      "battle_ram"
+    ]
+  },
+  {
+    "id": "fireball",
+    "name": "Fireball",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "spell",
+    "roles": [
+      "spell_medium",
+      "splash"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 1,
+    "synergies": [
+      "hog_rider",
+      "royal_giant",
+      "x_bow",
+      "royal_hogs"
+    ]
+  },
+  {
+    "id": "snowball",
+    "name": "Snowball",
+    "elixir": 2,
+    "rarity": "common",
+    "type": "spell",
+    "roles": [
+      "spell_small"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 8,
+    "synergies": [
+      "hog_rider",
+      "balloon",
+      "goblin_barrel"
+    ]
+  },
+  {
+    "id": "royal_delivery",
+    "name": "Royal Delivery",
+    "elixir": 3,
+    "rarity": "common",
+    "type": "spell",
+    "roles": [
+      "spell_small",
+      "splash"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 7,
+    "synergies": [
+      "hog_rider",
+      "miner",
+      "goblin_barrel"
+    ]
+  },
+  {
+    "id": "void",
+    "name": "Void",
+    "elixir": 3,
+    "rarity": "epic",
+    "type": "spell",
+    "roles": [
+      "spell_small",
+      "tank_killer"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 11,
+    "synergies": [
+      "golem",
+      "lava_hound",
+      "giant"
+    ]
+  },
+  {
+    "id": "goblin_curse",
+    "name": "Goblin Curse",
+    "elixir": 2,
+    "rarity": "epic",
+    "type": "spell",
+    "roles": [
+      "spell_small"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 9,
+    "synergies": [
+      "goblin_giant",
+      "golem",
+      "pekka"
+    ]
+  },
+  {
+    "id": "megaknight",
+    "name": "Mega Knight",
+    "elixir": 7,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "tank"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 7,
+    "synergies": [
+      "inferno_dragon",
+      "bats",
+      "zap",
+      "spear_goblins"
+    ]
+  },
+  {
+    "id": "graveyard",
+    "name": "Graveyard",
+    "elixir": 5,
+    "rarity": "legendary",
+    "type": "spell",
+    "roles": [
+      "win_condition"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 5,
+    "synergies": [
+      "poison",
+      "freeze",
+      "giant",
+      "bowler",
+      "baby_dragon",
+      "ice_wizard"
+    ]
+  },
+  {
+    "id": "cannon",
+    "name": "Cannon",
+    "elixir": 3,
+    "rarity": "common",
+    "type": "building",
+    "roles": [
+      "building",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": true,
+    "arena": 3,
+    "synergies": [
+      "hog_rider",
+      "x_bow",
+      "mortar",
+      "miner"
+    ]
+  },
+  {
+    "id": "goblin_drill",
+    "name": "Goblin Drill",
+    "elixir": 4,
+    "rarity": "epic",
+    "type": "building",
+    "roles": [
+      "win_condition",
+      "building"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": false,
+    "arena": 9,
+    "synergies": [
+      "poison",
+      "bomb_tower",
+      "magic_archer",
+      "firecracker"
+    ]
+  },
+  {
+    "id": "evo_bomber",
+    "name": "Evo Bomber",
+    "elixir": 2,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 2,
+    "synergies": [
+      "golem",
+      "giant",
+      "royal_giant"
+    ],
+    "evolution_of": "bomber",
+    "evolution": true
+  },
+  {
+    "id": "wizard_evo",
+    "name": "Evo Wizard",
+    "elixir": 5,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 5,
+    "synergies": [
+      "giant",
+      "golem",
+      "pekka"
+    ]
+  },
+  {
+    "id": "mega_minion",
+    "name": "Mega Minion",
+    "elixir": 3,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support",
+      "tank_killer"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 7,
+    "synergies": [
+      "golem",
+      "lava_hound",
+      "giant"
+    ]
+  },
+  {
+    "id": "skeleton_dragons",
+    "name": "Skeleton Dragons",
+    "elixir": 4,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "anti_air"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 11,
+    "synergies": [
+      "lava_hound",
+      "golem",
+      "giant"
+    ]
+  },
+  {
+    "id": "elite_barbarians",
+    "name": "Elite Barbarians",
+    "elixir": 6,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "tank_killer",
+      "win_condition"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 10,
+    "synergies": [
+      "rage",
+      "zap",
+      "fireball"
+    ]
+  },
+  {
+    "id": "rascals",
+    "name": "Rascals",
+    "elixir": 5,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "tank",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 9,
+    "synergies": [
+      "goblin_barrel",
+      "mortar",
+      "miner"
+    ]
+  },
+  {
+    "id": "goblin_machine",
+    "name": "Goblin Machine",
+    "elixir": 5,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 12,
+    "synergies": [
+      "goblin_giant",
+      "royal_giant",
+      "golem"
+    ]
+  },
+  {
+    "id": "suspicious_bush",
+    "name": "Suspicious Bush",
+    "elixir": 2,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "cycle",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 12,
+    "synergies": [
+      "goblin_barrel",
+      "miner",
+      "hog_rider"
+    ]
+  },
+  {
+    "id": "evo_skeletons",
+    "name": "Evo Skeletons",
+    "elixir": 1,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "cycle",
+      "tank_killer"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 1,
+    "synergies": [
+      "hog_rider",
+      "x_bow",
+      "mortar",
+      "miner"
+    ],
+    "evolution_of": "skeletons",
+    "evolution": true
+  },
+  {
+    "id": "evo_knight",
+    "name": "Evo Knight",
+    "elixir": 3,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "tank",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 1,
+    "synergies": [
+      "goblin_barrel",
+      "graveyard",
+      "x_bow"
+    ],
+    "evolution_of": "knight",
+    "evolution": true
+  },
+  {
+    "id": "evo_archers",
+    "name": "Evo Archers",
+    "elixir": 3,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support",
+      "tank_killer"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 1,
+    "synergies": [
+      "x_bow",
+      "mortar",
+      "hog_rider"
+    ],
+    "evolution_of": "archers",
+    "evolution": true
+  },
+  {
+    "id": "evo_firecracker",
+    "name": "Evo Firecracker",
+    "elixir": 3,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 10,
+    "synergies": [
+      "hog_rider",
+      "royal_giant",
+      "goblin_giant"
+    ],
+    "evolution_of": "firecracker",
+    "evolution": true
+  },
+  {
+    "id": "evo_tesla",
+    "name": "Evo Tesla",
+    "elixir": 4,
+    "rarity": "common",
+    "type": "building",
+    "roles": [
+      "building",
+      "anti_air",
+      "tank_killer"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 4,
+    "synergies": [
+      "x_bow",
+      "hog_rider",
+      "mortar"
+    ],
+    "evolution_of": "tesla",
+    "evolution": true
+  },
+  {
+    "id": "evo_mortar",
+    "name": "Evo Mortar",
+    "elixir": 4,
+    "rarity": "common",
+    "type": "building",
+    "roles": [
+      "win_condition",
+      "siege",
+      "building",
+      "splash"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 6,
+    "synergies": [
+      "miner",
+      "knight",
+      "archers",
+      "skeletons",
+      "log",
+      "rocket"
+    ],
+    "evolution_of": "mortar",
+    "evolution": true
+  },
+  {
+    "id": "evo_barbarians",
+    "name": "Evo Barbarians",
+    "elixir": 5,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "tank_killer",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 3,
+    "synergies": [
+      "golem",
+      "giant",
+      "royal_giant"
+    ],
+    "evolution_of": "barbarians",
+    "evolution": true
+  },
+  {
+    "id": "evo_royal_giant",
+    "name": "Evo Royal Giant",
+    "elixir": 6,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "win_condition",
+      "tank"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "arena": 7,
+    "synergies": [
+      "fisherman",
+      "fireball",
+      "lightning",
+      "zap"
+    ],
+    "evolution_of": "royal_giant",
+    "evolution": true
+  },
+  {
+    "id": "evo_battle_ram",
+    "name": "Evo Battle Ram",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "win_condition"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "arena": 3,
+    "synergies": [
+      "pekka",
+      "bandit",
+      "royal_ghost",
+      "zap"
+    ],
+    "evolution_of": "battle_ram",
+    "evolution": true
+  },
+  {
+    "id": "evo_valkyrie",
+    "name": "Evo Valkyrie",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "tank"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 2,
+    "synergies": [
+      "giant",
+      "golem",
+      "hog_rider",
+      "goblin_barrel"
+    ],
+    "evolution_of": "valkyrie",
+    "evolution": true
+  },
+  {
+    "id": "evo_megaknight",
+    "name": "Evo Mega Knight",
+    "elixir": 7,
+    "rarity": "legendary",
+    "type": "troop",
+    "roles": [
+      "splash",
+      "tank"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 7,
+    "synergies": [
+      "inferno_dragon",
+      "bats",
+      "zap",
+      "spear_goblins"
+    ],
+    "evolution_of": "megaknight",
+    "evolution": true
+  },
+  {
+    "id": "evo_pekka",
+    "name": "Evo P.E.K.K.A.",
+    "elixir": 7,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "tank_killer",
+      "tank"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 4,
+    "synergies": [
+      "battle_ram",
+      "bandit",
+      "royal_ghost",
+      "electro_wizard",
+      "poison"
+    ],
+    "evolution_of": "pekka",
+    "evolution": true
+  },
+  {
+    "id": "evo_zap",
+    "name": "Evo Zap",
+    "elixir": 2,
+    "rarity": "common",
+    "type": "spell",
+    "roles": [
+      "spell_small"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 4,
+    "synergies": [
+      "hog_rider",
+      "pekka",
+      "golem",
+      "giant",
+      "battle_ram"
+    ],
+    "evolution_of": "zap",
+    "evolution": true
+  },
+  {
+    "id": "evo_cannon",
+    "name": "Evo Cannon",
+    "elixir": 3,
+    "rarity": "common",
+    "type": "building",
+    "roles": [
+      "building",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "arena": 3,
+    "synergies": [
+      "hog_rider",
+      "x_bow",
+      "mortar",
+      "miner"
+    ],
+    "evolution_of": "cannon",
+    "evolution": true
+  },
+  {
+    "id": "evo_wall_breakers",
+    "name": "Evo Wall Breakers",
+    "elixir": 2,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "win_condition",
+      "cycle"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "arena": 5,
+    "synergies": [
+      "miner",
+      "magic_archer",
+      "battle_ram"
+    ],
+    "evolution_of": "wall_breakers",
+    "evolution": true
+  },
+  {
+    "id": "evo_musketeer",
+    "name": "Evo Musketeer",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support",
+      "tank_killer"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 1,
+    "synergies": [
+      "giant",
+      "golem",
+      "hog_rider"
+    ],
+    "evolution_of": "musketeer",
+    "evolution": true
+  },
+  {
+    "id": "evo_dart_goblin",
+    "name": "Evo Dart Goblin",
+    "elixir": 3,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support",
+      "cycle"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "arena": 9,
+    "synergies": [
+      "goblin_barrel",
+      "miner",
+      "princess",
+      "hog_rider"
+    ],
+    "evolution_of": "dart_goblin",
+    "evolution": true
+  },
+  {
+    "id": "cannoneer",
+    "name": "Cannoneer",
+    "elixir": 0,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "anti_air"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "evolution": false,
+    "evolution_of": "",
+    "arena": 0,
+    "synergies": []
+  },
+  {
+    "id": "dagger_duchess",
+    "name": "Dagger Duchess",
+    "elixir": 0,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "evolution": false,
+    "evolution_of": "",
+    "arena": 0,
+    "synergies": []
+  },
+  {
+    "id": "royal_chef",
+    "name": "Royal Chef",
+    "elixir": 0,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "evolution": false,
+    "evolution_of": "",
+    "arena": 0,
+    "synergies": []
+  },
+  {
+    "id": "barbarian_barrel",
+    "name": "Barbarian Barrel",
+    "elixir": 2,
+    "rarity": "epic",
+    "type": "spell",
+    "roles": [
+      "spell_small",
+      "splash"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": false,
+    "evolution_of": "",
+    "arena": 3,
+    "synergies": [
+      "golem",
+      "giant",
+      "hog_rider"
+    ]
+  },
+  {
+    "id": "berserker",
+    "name": "Berserker",
+    "elixir": 2,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "support",
+      "cycle"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": false,
+    "evolution_of": "",
+    "arena": 12,
+    "synergies": [
+      "golem",
+      "giant"
+    ]
+  },
+  {
+    "id": "boss_bandit",
+    "name": "Boss Bandit",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": false,
+    "evolution_of": "",
+    "arena": 12,
+    "synergies": [
+      "pekka",
+      "battle_ram"
+    ]
+  },
+  {
+    "id": "electro_spirit",
+    "name": "Electro Spirit",
+    "elixir": 1,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "cycle",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "evolution": false,
+    "evolution_of": "",
+    "arena": 12,
+    "synergies": [
+      "hog_rider",
+      "royal_giant"
+    ]
+  },
+  {
+    "id": "ice_golem",
+    "name": "Ice Golem",
+    "elixir": 2,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "tank",
+      "cycle",
+      "support"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "evolution": false,
+    "evolution_of": "",
+    "arena": 8,
+    "synergies": [
+      "hog_rider",
+      "x_bow",
+      "balloon"
+    ]
+  },
+  {
+    "id": "minion_horde",
+    "name": "Minion Horde",
+    "elixir": 5,
+    "rarity": "common",
+    "type": "troop",
+    "roles": [
+      "anti_air",
+      "swarm",
+      "support"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "evolution": false,
+    "evolution_of": "",
+    "arena": 4,
+    "synergies": [
+      "lava_hound",
+      "golem",
+      "miner"
+    ]
+  },
+  {
+    "id": "rune_giant",
+    "name": "Rune Giant",
+    "elixir": 4,
+    "rarity": "epic",
+    "type": "troop",
+    "roles": [
+      "tank",
+      "support"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": false,
+    "evolution_of": "",
+    "arena": 12,
+    "synergies": [
+      "golem",
+      "giant",
+      "hog_rider"
+    ]
+  },
+  {
+    "id": "spirit_empress",
+    "name": "Spirit Empress",
+    "elixir": 3,
+    "rarity": "champion",
+    "type": "troop",
+    "roles": [
+      "support",
+      "anti_air"
+    ],
+    "targets": [
+      "air",
+      "ground"
+    ],
+    "evolution": false,
+    "evolution_of": "",
+    "arena": 12,
+    "synergies": [
+      "hog_rider",
+      "giant"
+    ]
+  },
+  {
+    "id": "goblin_demolisher",
+    "name": "Goblin Demolisher",
+    "elixir": 4,
+    "rarity": "rare",
+    "type": "troop",
+    "roles": [
+      "win_condition",
+      "support"
+    ],
+    "targets": [
+      "buildings"
+    ],
+    "evolution": false,
+    "evolution_of": "",
+    "arena": 12,
+    "synergies": [
+      "goblin_giant",
+      "miner"
+    ]
+  },
+  {
+    "id": "vines",
+    "name": "Vines",
+    "elixir": 1,
+    "rarity": "common",
+    "type": "spell",
+    "roles": [
+      "spell_small",
+      "cycle"
+    ],
+    "targets": [
+      "ground"
+    ],
+    "evolution": false,
+    "evolution_of": "",
+    "arena": 12,
+    "synergies": [
+      "hog_rider",
+      "goblin_barrel"
+    ]
+  }
+]
